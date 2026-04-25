@@ -1,0 +1,26 @@
+[package]
+name = "tcp_rust"
+version = "0.1.0"
+edition = "2021"
+authors = ["TCP from Scratch"]
+description = "TCP protocol implementation from scratch using raw sockets (Linux)"
+license = "MIT"
+
+[[bin]]
+name = "echo_server"
+path = "src/main.rs"
+
+[dependencies]
+libc    = "0.2"
+log     = "0.4"
+env_logger = "0.11"
+
+[dev-dependencies]
+# No external test dependencies required
+
+[profile.dev]
+# Keep debug info for better error messages
+debug = true
+
+[profile.release]
+opt-level = 3

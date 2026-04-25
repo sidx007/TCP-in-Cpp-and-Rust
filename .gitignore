@@ -1,0 +1,44 @@
+# ─── C++ Build Artifacts ────────────────────────────────────────────────────
+tcp_cpp/build/
+tcp_cpp/.cache/
+tcp_cpp/CMakeFiles/
+tcp_cpp/CMakeCache.txt
+tcp_cpp/cmake_install.cmake
+tcp_cpp/Makefile
+tcp_cpp/**/*.o
+tcp_cpp/**/*.a
+tcp_cpp/**/*.so
+tcp_cpp/**/*.d
+
+# ─── Rust Build Artifacts ───────────────────────────────────────────────────
+tcp_rust/target/
+Cargo.lock
+
+# ─── Editor / IDE ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Clangd / compile_commands ───────────────────────────────────────────────
+compile_commands.json
+.clangd/
+
+# ─── Sanitizer / profiling output ────────────────────────────────────────────
+*.profdata
+*.profraw
+asan.log*
+ubsan.log*
+
+# ─── pcap captures ───────────────────────────────────────────────────────────
+*.pcap
+*.pcapng
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+
+# ─── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
